@@ -1,0 +1,9 @@
+{
+  "name": "WORLD ORDER 2026",
+  "short_name": "WORLD ORDER",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b111a",
+  "theme_color": "#101a27",
+  "description": "Мобільна глобальна стратегія"
+}
