@@ -1,9 +1,1 @@
-{
-  "name": "WORLD ORDER 2026",
-  "short_name": "WORLD ORDER",
-  "start_url": "./index.html",
-  "display": "standalone",
-  "background_color": "#0b111a",
-  "theme_color": "#101a27",
-  "description": "Мобільна глобальна стратегія"
-}
+{"name":"WORLD PRESIDENT","short_name":"WORLD PRES","start_url":"./index.html","display":"standalone","background_color":"#0b1220","theme_color":"#101a2b","orientation":"portrait","icons":[{"src":"./icon-192.png","sizes":"192x192","type":"image/png"},{"src":"./icon-512.png","sizes":"512x512","type":"image/png"}]}
